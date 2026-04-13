@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.nehodating.app",
+    "sha256_cert_fingerprints": [
+      "54:B1:77:E3:EB:15:F9:DB:EB:D1:C8:EC:09:A3:7F:6D:55:74:A9:90:2F:DE:75:EB:27:58:EE:0D:8E:EB:65:45"
+    ]
+  }
+}]
